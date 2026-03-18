@@ -1,0 +1,17 @@
+name: "Mypy Extensions"
+description:
+    "The mypy_extensions module defines extensions to the Python standard "
+    "library typing module that are supported by the mypy type checker and the "
+    "mypyc compiler."
+
+third_party {
+  identifier {
+    type: "Git"
+    value: "https://github.com/python/mypy_extensions"
+    primary_source: true
+    version: "1.1.0"
+  }
+  version: "1.1.0"
+  last_upgrade_date { year: 2026 month: 3 day: 18 }
+  license_type: NOTICE
+}
